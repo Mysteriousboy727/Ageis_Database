@@ -1,0 +1,24 @@
+{
+    "validation_date": "2025-11-26 21:15:57",
+    "dataset_path": "data\\raw\\atm_fraud_dataset.csv",
+    "overall_status": "PASSED",
+    "checks": {
+        "passed": [
+            "No missing values",
+            "Geographic coordinates valid",
+            "Fraud types valid",
+            "Temporal consistency valid",
+            "Numerical ranges valid",
+            "Dataset balanced",
+            "No duplicates"
+        ],
+        "warnings": [],
+        "failed": []
+    },
+    "dataset_stats": {
+        "total_records": 1000,
+        "total_features": 27,
+        "hotspot_ratio": 0.5,
+        "fraud_ratio": 0.504
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "generation_date": "2025-11-26 21:14:33",
+    "n_records": 1000,
+    "n_features": 27,
+    "hotspot_distribution": {
+        "predicted_hotspots": 500,
+        "actual_frauds": 504,
+        "balance_ratio": 0.5
+    },
+    "fraud_types": {
+        "OTP_Theft": 137,
+        "Card_Skimming": 131,
+        "Card_Not_Present": 127,
+        "Mule_Withdrawal": 127,
+        "ATM_Impersonation": 125,
+        "SIM_Swap_ATM": 124,
+        "UPI_Pull_Fraud": 118,
+        "Cloned_Card": 111
+    },
+    "cities": {
+        "Mumbai": 238,
+        "Delhi": 198,
+        "Bangalore": 154,
+        "Hyderabad": 123,
+        "Chennai": 109,
+        "Kolkata": 77,
+        "Ahmedabad": 56,
+        "Pune": 45
+    },
+    "date_range": {
+        "start": "2024-01-01 10:04:00",
+        "end": "2024-12-31 20:21:00"
+    },
+    "features": [
+        "complaint_id",
+        "transaction_id",
+        "atm_id",
+        "latitude",
+        "longitude",
+        "district",
+        "state",
+        "fraud_timestamp",
+        "withdrawal_timestamp",
+        "hour_of_day",
+        "day_of_week",
+        "is_weekend",
+        "time_to_withdraw_after_fraud",
+        "type_of_fraud",
+        "amount",
+        "device_type",
+        "bank_code",
+        "distance_from_previous_fraud",
+        "historical_risk_score_of_location",
+        "cctv_present",
+        "atm_guard_available",
+        "network_type",
+        "repeat_fraud_in_area",
+        "fraud_cluster_density",
+        "predicted_hotspot_label",
+        "actual_outcome",
+        "hotspot_probability_score"
+    ],
+    "geographic_bounds": {
+        "min_lat": 12.867709,
+        "max_lat": 28.83514,
+        "min_lon": 72.465039,
+        "max_lon": 88.498552
+    }
+}
